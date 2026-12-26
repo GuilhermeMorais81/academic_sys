@@ -25,5 +25,13 @@ Crie uma pasta _lib_ no diretorio raiz e inclua os arquivos _.jar_ baixados.
 
 Em seguida, você pode utilizar o VScode com a _Extension Pack for Java_ e executar o sistema.
 
+## Contribuição
+
+Caso você deseje reportar um bug, possiveis funcionalidades novas ou fazer comentarios relevantes relacionados ao sistema, sinta-se a vontade em abrir um issue nesse repositorio.
+
+## Licenças
+
+Para duvidas em relação à licença e direitos autorais, acesse o arquivo `LICENSE`, presente no diretorio raiz do projeto.
+
 
 
